@@ -5,7 +5,6 @@ contracts/target/
 contracts/**/test_snapshots/
 contracts/cobertura.xml
 dist
-.env
 .next
 .cargo-home/
 .cargo-target/
@@ -26,9 +25,10 @@ BUG_HUNT_ANSWER_KEY.md
 data
 skills-lock.json
 
-# Production secrets — never commit the filled production env (template is .env.production.example)
+# Production secrets: never commit the filled production env (template is .env.production.example)
 backend/.env.production
 frontend/.env.production
 
 # soroban test snapshots
 contracts/*/test_snapshots/
+config.bat
